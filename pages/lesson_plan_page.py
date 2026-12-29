@@ -67,7 +67,7 @@ class LessonPlanPage(BasePage):
             Text.NAV_HOME, Text.NAV_LESSONS, Text.NAV_CLASS,
             Text.NAV_STUDENTS, Text.NAV_MANAGE, Text.MENU_BUTTON,
             Text.TITLE_LESSON_PLAN, Text.LESSON_START, Text.LESSON_RESTART,
-            Text.LESSON_STOP,
+            Text.LESSON_STOP, Text.LESSON_NOTIFY,
             Text.DARK_MODE_TOGGLE, Text.LIGHT_MODE_TOGGLE,
         }
         titles = []

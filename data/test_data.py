@@ -139,6 +139,8 @@ class Text:
     LESSON_RESTART = "RESTART"
     # v2.5.4: a lesson in progress offers STOP.
     LESSON_STOP = "STOP"
+    # Bell button on every numbered lesson card (seen in v2.6.1).
+    LESSON_NOTIFY = "Send notification"
 
     # Class / Student Report filters.
     FILTER_BY_CATEGORY = "FILTER BY CATEGORY"
